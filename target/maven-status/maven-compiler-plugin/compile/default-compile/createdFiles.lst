@@ -1,0 +1,8 @@
+pages\AmazonCartPage.class
+pages\AmazonLoginPage.class
+pages\AmazonProductPage.class
+utils\ExcelUtils.class
+locators\AmazonLocators.class
+pages\AmazonHomePage.class
+utils\ScreenshotUtils.class
+tests\BaseTest.class
